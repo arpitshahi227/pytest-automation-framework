@@ -1,0 +1,7 @@
+pytest
+selenium
+webdriver-manager
+requests
+responses
+pytest-html
+pytest-mock

@@ -1,0 +1,10 @@
+{
+"dev": {
+"ui_base": "https://the-internet.herokuapp.com",
+"api_base": "https://reqres.in/api"
+},
+"qa": {
+"ui_base": "https://the-internet.herokuapp.com",
+"api_base": "https://reqres.in/api"
+}
+}

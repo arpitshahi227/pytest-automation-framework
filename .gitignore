@@ -1,0 +1,23 @@
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Selenium drivers (webdriver-manager handles it)
+drivers/
+chromedriver.exe
+geckodriver.exe
+
+# Logs & reports
+logs/
+reports/
+screenshots/
+
+# Virtual environment
+.venv/
+env/
+venv/
+
+# IDE settings
+.vscode/
+.idea/

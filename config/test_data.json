@@ -1,0 +1,10 @@
+{
+"login": {
+"username": "tomsmith",
+"password": "SuperSecretPassword!"
+},
+"reqres_login": {
+"email": "eve.holt@reqres.in",
+"password": "cityslicka"
+}
+}
